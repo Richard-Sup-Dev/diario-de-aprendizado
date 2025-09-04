@@ -1,0 +1,11 @@
+# arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# ambientes
+.env
+venv/
+node_modules/
